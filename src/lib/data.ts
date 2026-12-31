@@ -385,6 +385,16 @@ export const releases: Release[] = [
       },
     },
   },
+  {
+    title: "Catharsis pre5",
+    version: "2.0 pre5",
+    summary: "Various fixes",
+    downloads: {
+      "Catharsis b.13+": {
+        full: "https://cdn.modrinth.com/data/khMbd0K1/versions/ZvrKZR97/FurSky%20Reborn.cats.zip",
+      },
+    },
+  },
 ];
 
 export const splashTextCollection: string[] = [
